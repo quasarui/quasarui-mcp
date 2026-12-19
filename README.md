@@ -1,5 +1,7 @@
 # QuasarUI MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-quasarui-quasarui-mcp-6f56b39b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-quasarui-quasarui-mcp-6f56b39b)
+
 Let your AI assistant find [QuasarUI](https://www.quasarui.com) Components for [Quasar Framework](https://quasar.dev) (Vue) and paste their source into your project.
 
 Ask for "a pricing table with a monthly and yearly toggle" and your assistant searches the catalogue, picks a matching Component and pastes its code.
